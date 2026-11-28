@@ -1,4 +1,4 @@
-/* Browser-only product demo. No AI calls, analytics, cookies, or account storage. */
+/* Browser-only product demo. No AI calls or account storage. Optional first-party metrics live in analytics.js. */
 const navigation = document.querySelector("#navigation");
 const menuToggle = document.querySelector(".menu-toggle");
 function closeMenu() {
