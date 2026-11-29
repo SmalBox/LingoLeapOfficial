@@ -14,14 +14,14 @@ For offline sentence translation, download one model once: **[Q8 recommended, 1.
 
 If the in-app download is slow or fails, use a browser or download tool. In Settings → Query & Translation, choose **Install downloaded model file**. LingoLeap verifies and configures it automatically. No Python, Ollama or API key is required for local translation.
 
-## New in v0.45.2: desktop pins that feel more natural
+## New in v0.46.0: Yuezai welcomes you in
 
-- **Pinch to zoom on Mac.** Two-finger scrolling adjusts opacity. Mouse wheel controls stay the same: scroll to zoom, Ctrl/Command + scroll for opacity.
-- **Hints when you need them.** Capture and pin icons show their tooltips faster, with quick switching between controls. Hints do not resize or push the toolbar.
-- **A cleaner pin menu.** Image/menu opacity and smaller image exports are under **More**. Lock/unlock stays in the main toolbar; the opacity panel takes you back to More.
-- **Clear, accurate labels.** Corrected Esc and inherited toolbar hints, added bold/italic descriptions, and kept hints in sync with lock state and your interface language.
-- **Smoother editing.** Drawing, More and opacity panels fit their content, and old hints disappear when you leave, switch images or close the menu.
-- **Keep your familiar tools.** Automatic cloud login, two free themes, batch image OCR, screenshot collages, smaller exports and the offline learning workflow remain available.
+- **A smoother first opening.** Animation assets warm up after launch. The entrance completes naturally before ready content appears, reducing first-open pauses and flashes.
+- **A companion that belongs to your workspace.** Yuezai flies from the center to the top-left corner when opening, and returns to the center when closing. Themed light, petals or stars expand and gather along the way.
+- **Connected transitions.** Rapid opening, closing and reversals stay continuous. Motion-off and system reduced-motion preferences are respected.
+- **Automatic sign-in with a clear explanation.** Valid saved sessions restore automatically. If Mac Keychain permission is needed, LingoLeap explains why before requesting it, then continues restoring your account without another cloud password entry.
+- **Return quietly with existing permission.** Canceling authorization keeps the saved session and avoids repeated prompts during the same launch. First-time setup also explains secure storage.
+- **Keep your familiar tools and materials.** Desktop capture, pins, trackpad controls, quick tooltips and free sign-in gifts stay available. Profiles, dictionaries and compatible models are reused.
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login does not automatically upload or sync your learning library. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
@@ -31,8 +31,8 @@ Offline dictionary, capture, OCR and installed-model translation remain availabl
 
 | What you need | What to get |
 | --- | --- |
-| First installation on Mac | `LingoLeap-0.45.2-macos-arm64.zip` — Apple Silicon, M-series |
-| First installation on Windows | `LingoLeap-0.45.2-windows-x64.zip` — Windows x64 |
+| First installation on Mac | `LingoLeap-0.46.0-macos-arm64.zip` — Apple Silicon, M-series |
+| First installation on Windows | `LingoLeap-0.46.0-windows-x64.zip` — Windows x64 |
 | Offline sentence translation | Install Q8 or Q6 from Settings after opening the app |
 | A computer that stays offline | Download the app and one model in advance; follow the [offline guide](https://smalbox.github.io/LingoLeapOfficial/#offline) |
 | Updating an existing app | Use Settings → Software updates; download, then Restart and install |

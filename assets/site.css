@@ -580,12 +580,3 @@ h2 { font-size: clamp(32px, 3.1vw, 43px); line-height: 1.45; font-weight: 650; l
 
 .offline-manual-download { margin-top: 24px; padding: 22px; border: 1px solid var(--line, #dddcd4); border-radius: 18px; }
 .offline-manual-download p { margin: 8px 0 14px; line-height: 1.8; }
-
-/* First-party metrics disclosure stays quiet until opened. */
-.site-analytics { position: relative; font-size: 12px; }
-.site-analytics summary { cursor: pointer; color: var(--ink, #23362d); }
-.site-analytics > div { position: absolute; right: 0; bottom: 30px; width: min(340px, 80vw); padding: 20px; border: 1px solid #dae2d7; border-radius: 16px; background: #fffdf8; color: #405144; box-shadow: 0 12px 42px #203d2224; z-index: 20; }
-.site-analytics p { font-size: 12px; line-height: 1.8; margin: 0 0 12px; }
-.site-analytics button { padding: 8px 14px; border: 1px solid #dce4d9; border-radius: 20px; background: #f1f5ee; color: #23362d; cursor: pointer; font: inherit; }
-.site-analytics button:disabled { cursor: default; opacity: .65; }
-@media (max-width: 800px) { .site-analytics > div { left: 0; right: auto; } }
