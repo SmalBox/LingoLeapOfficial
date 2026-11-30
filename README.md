@@ -1,5 +1,7 @@
 # LingoLeap 语跃
 
+English | [简体中文](README.zh-CN.md)
+
 > Understand it now. Keep it. Use it again.
 
 **Your desktop companion for Korean, Chinese and English.** Capture a sentence from the screen, translate it offline, explore its meaning when you need more help, and keep useful answers in your own learning library.
@@ -14,14 +16,17 @@ For offline sentence translation, download one model once: **[Q8 recommended, 1.
 
 If the in-app download is slow or fails, use a browser or download tool. In Settings → Query & Translation, choose **Install downloaded model file**. LingoLeap verifies and configures it automatically. No Python, Ollama or API key is required for local translation.
 
-## New in v0.46.0: Yuezai welcomes you in
+## New in v0.47.0: capture, mark and keep it close
 
-- **A smoother first opening.** Animation assets warm up after launch. The entrance completes naturally before ready content appears, reducing first-open pauses and flashes.
-- **A companion that belongs to your workspace.** Yuezai flies from the center to the top-left corner when opening, and returns to the center when closing. Themed light, petals or stars expand and gather along the way.
-- **Connected transitions.** Rapid opening, closing and reversals stay continuous. Motion-off and system reduced-motion preferences are respected.
-- **Automatic sign-in with a clear explanation.** Valid saved sessions restore automatically. If Mac Keychain permission is needed, LingoLeap explains why before requesting it, then continues restoring your account without another cloud password entry.
-- **Return quietly with existing permission.** Canceling authorization keeps the saved session and avoids repeated prompts during the same launch. First-time setup also explains secure storage.
-- **Keep your familiar tools and materials.** Desktop capture, pins, trackpad controls, quick tooltips and free sign-in gifts stay available. Profiles, dictionaries and compatible models are reused.
+- Capture snaps to windows and clearly bounded rectangular panels, restores the candidate area to original brightness and shows its pixel dimensions. Tab switches panel/window targeting; Alt temporarily bypasses snapping.
+- Pick colors with an eyedropper. Press I during capture for a pixel magnifier, F for HEX/RGB/HSL, arrow keys for precise movement, C to copy, and Esc to return to editing.
+- Mosaic supports rectangular and brush strokes with visible brush and block previews. Flip pins horizontally or vertically, with shared undo and redo for flips and annotations.
+- Pin styles open beside the toolbar in a separate submenu. Toggle rounded corners independently and cycle between no effect, a shadow with a crisp accent edge, and a shadow with a soft feathered accent glow.
+- Hold Shift with the pen or arrow to draw straight lines in eight directions. Text input is smoother and dragged text previews live; on demanding scenes, a brief pause updates the preview without releasing the mouse.
+- Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
+- Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
+
+[阅读本版中文更新说明](assets/release-notes-v0.47.0-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login does not automatically upload or sync your learning library. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
@@ -31,8 +36,8 @@ Offline dictionary, capture, OCR and installed-model translation remain availabl
 
 | What you need | What to get |
 | --- | --- |
-| First installation on Mac | `LingoLeap-0.46.0-macos-arm64.zip` — Apple Silicon, M-series |
-| First installation on Windows | `LingoLeap-0.46.0-windows-x64.zip` — Windows x64 |
+| First installation on Mac | `LingoLeap-0.47.0-macos-arm64.zip` — Apple Silicon, M-series |
+| First installation on Windows | `LingoLeap-0.47.0-windows-x64.zip` — Windows x64 |
 | Offline sentence translation | Install Q8 or Q6 from Settings after opening the app |
 | A computer that stays offline | Download the app and one model in advance; follow the [offline guide](https://smalbox.github.io/LingoLeapOfficial/#offline) |
 | Updating an existing app | Use Settings → Software updates; download, then Restart and install |
