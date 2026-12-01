@@ -6,7 +6,7 @@
 
 **放在桌面上的中英韩语言助手。** 从歌词、台词、教材与工作消息里截下一句话，离线识别、查词和翻译，再按需讲解，留下适合自己的学习资料。
 
-**[下载语跃](https://github.com/SmalBox/LingoLeapOfficial/releases)** · [官网](https://smalbox.github.io/LingoLeapOfficial/) · [本版中文更新说明](assets/release-notes-v0.47.0-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/LingoLeapOfficial/-/releases)
+**[下载语跃](https://github.com/SmalBox/LingoLeapOfficial/releases)** · [官网](https://smalbox.github.io/LingoLeapOfficial/) · [本版中文更新说明](assets/release-notes-v0.47.1-zh-CN.md) · [腾讯 CNB 加速下载](https://cnb.cool/DipSugar/LingoLeapOfficial/-/releases)
 
 ## 离线翻译模型下载
 
@@ -14,7 +14,13 @@
 
 软件内下载慢或失败时，可使用浏览器或下载工具下载 GGUF 文件。在“设置 → 查询与翻译”选择“安装已下载的模型文件”，软件会校验并自动配置。离线翻译无需 Python、Ollama 或 API Key。
 
-## v0.47.0：截得顺手，贴得清楚
+## v0.47.1：启动更安心，继续用熟悉的语跃
+
+- 修复 Windows 开机启动仍指向旧程序、重启后出现资料版本提示的问题。更新或移动软件后，正常打开新版即可修正已有的开机启动位置。
+- 保留你的开机启动选择，也尊重系统中已经禁用的状态。启动维护在后台完成，避免影响打开软件。
+- 个人资料、学习记录、词库与兼容的离线模型继续使用，无需清空数据或重新下载模型。
+
+### 截图与贴图，继续顺手使用
 
 - 截图可自动吸附窗口及有明显边界的矩形区块，候选区恢复原图亮度并显示像素尺寸；Tab 切换区块／整窗，Alt 临时自由框选。
 - 颜色面板加入吸管取色。截图中按 I 打开像素放大镜，F 切换 HEX／RGB／HSL，方向键微调，C 复制，Esc 返回原编辑。
@@ -32,8 +38,8 @@
 
 | 使用情况 | 选择 |
 | --- | --- |
-| Mac 首次安装 | `LingoLeap-0.47.0-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
-| Windows 首次安装 | `LingoLeap-0.47.0-windows-x64.zip`，适用于 Windows x64 |
+| Mac 首次安装 | `LingoLeap-0.47.1-macos-arm64.zip`，适用于 Apple Silicon / M 系列 |
+| Windows 首次安装 | `LingoLeap-0.47.1-windows-x64.zip`，适用于 Windows x64 |
 | 需要离线句子翻译 | 打开软件，在设置中一键安装 Q8 或 Q6，二选一即可 |
 | 电脑不能联网 | 提前下载程序和一个模型，按下方离线部署说明放置或导入 |
 | 已安装软件要升级 | 在“设置 → 软件更新”下载，完成后“重启并安装” |
@@ -42,7 +48,7 @@
 
 ## 第一次使用
 
-1. 从[版本下载页](https://github.com/SmalBox/LingoLeapOfficial/releases)下载匹配系统的完整 ZIP。Mac 解压后将 `LingoLeap.app` 放入“应用程序”；Windows 保留解压后的全部文件，打开 `LingoLeap.exe`。
+1. 从[版本下载页](https://github.com/SmalBox/LingoLeapOfficial/releases)下载匹配系统的完整 ZIP。Mac 解压后将 `LingoLeap.app` 放入“应用程序”；Windows 将解压后的完整文件夹放在固定位置，打开 `LingoLeap.exe`。
 2. 选择简体中文、繁体中文、英文或韩语界面。
 3. 在“设置 → 查询与翻译”选择模型并点击“下载并启用”：**Q8 推荐，约 1.91 GB；Q6 较小，约 1.47 GB**。软件自动安装到默认共享目录并选用，等待期间可以先查词典。
 4. Mac 使用 `⌘ + Shift + Space`，Windows 使用 `Ctrl + Shift + Space` 呼出查询，输入或粘贴词句。

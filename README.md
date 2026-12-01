@@ -16,7 +16,13 @@ For offline sentence translation, download one model once: **[Q8 recommended, 1.
 
 If the in-app download is slow or fails, use a browser or download tool. In Settings → Query & Translation, choose **Install downloaded model file**. LingoLeap verifies and configures it automatically. No Python, Ollama or API key is required for local translation.
 
-## New in v0.47.0: capture, mark and keep it close
+## New in v0.47.1: a more reliable start
+
+- Fixed Windows login startup opening an old copy of LingoLeap and showing a data-version warning. Open the new app once after updating or moving it to repair an existing startup entry.
+- Your startup preference and disabled state in Windows are respected. Startup maintenance runs in the background so it stays out of your way.
+- Keep your materials, learning records, dictionaries and compatible offline models. No data reset or model download is needed.
+
+### Capture, mark and keep it close
 
 - Capture snaps to windows and clearly bounded rectangular panels, restores the candidate area to original brightness and shows its pixel dimensions. Tab switches panel/window targeting; Alt temporarily bypasses snapping.
 - Pick colors with an eyedropper. Press I during capture for a pixel magnifier, F for HEX/RGB/HSL, arrow keys for precise movement, C to copy, and Esc to return to editing.
@@ -26,7 +32,7 @@ If the in-app download is slow or fails, use a browser or download tool. In Sett
 - Captures become desktop pins in place, with a brief edge shimmer to confirm placement. Closing, toolbar hover, copy, save and recognition feedback connect more smoothly. Motion can be disabled and respects system reduced-motion preferences.
 - Improved capture startup, tooltip edges and toolbar layout. Lossless originals, image history, offline OCR and translation, local materials and compatible models remain available.
 
-[阅读本版中文更新说明](assets/release-notes-v0.47.0-zh-CN.md)
+[阅读本版中文更新说明](assets/release-notes-v0.47.1-zh-CN.md)
 
 Offline dictionary, capture, OCR and installed-model translation remain available without a cloud account. Cloud login does not automatically upload or sync your learning library. Account registration follows the instructions in the app; AI provider usage is separate from the free welcome gift.
 
@@ -36,8 +42,8 @@ Offline dictionary, capture, OCR and installed-model translation remain availabl
 
 | What you need | What to get |
 | --- | --- |
-| First installation on Mac | `LingoLeap-0.47.0-macos-arm64.zip` — Apple Silicon, M-series |
-| First installation on Windows | `LingoLeap-0.47.0-windows-x64.zip` — Windows x64 |
+| First installation on Mac | `LingoLeap-0.47.1-macos-arm64.zip` — Apple Silicon, M-series |
+| First installation on Windows | `LingoLeap-0.47.1-windows-x64.zip` — Windows x64 |
 | Offline sentence translation | Install Q8 or Q6 from Settings after opening the app |
 | A computer that stays offline | Download the app and one model in advance; follow the [offline guide](https://smalbox.github.io/LingoLeapOfficial/#offline) |
 | Updating an existing app | Use Settings → Software updates; download, then Restart and install |
@@ -46,7 +52,7 @@ The full app ZIP includes dictionaries, OCR and the translation engine. Model we
 
 ## Start in a minute
 
-1. Extract the full ZIP. On Mac, move `LingoLeap.app` to Applications. On Windows, keep the extracted folder intact and open `LingoLeap.exe`.
+1. Extract the full ZIP. On Mac, move `LingoLeap.app` to Applications. On Windows, keep the extracted folder intact in a permanent location and open `LingoLeap.exe`.
 2. Choose your display language: Simplified Chinese, Traditional Chinese, English or Korean.
 3. Open Settings → Query & Translation → **Download and enable** for Q8 or Q6. LingoLeap downloads, verifies, installs and selects it. You can use the dictionary while waiting.
 4. Open quick lookup with **⌘ + Shift + Space** on Mac or **Ctrl + Shift + Space** on Windows. Type or paste a word or sentence.
